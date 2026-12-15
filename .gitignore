@@ -1,0 +1,25 @@
+# Build outputs
+Debug/
+Release/
+build/
+.vscode/
+STM32F446RE_RTOS_Audio_Spectrum_Analyzer_Project_Report.pdf
+*.elf
+*.bin
+*.hex
+*.map
+*.o
+*.d
+*.su
+*.cyclo
+*.list
+
+# Trace / temporary artifacts
+*.log
+*.tmp
+
+# Keep STM32CubeIDE & CubeMX project files:
+# !.cproject
+# !.project
+# !.mxproject
+# !*.ioc
