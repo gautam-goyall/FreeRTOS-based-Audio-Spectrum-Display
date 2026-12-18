@@ -71,8 +71,6 @@ In our DSP/display scaling pipeline, **`3.125`** acts as a fixed normalization/s
    * Prevents loud audio inputs from pinning every bar at maximum height immediately.
    * Keeps quieter frequency bands distinguishable on a 64-pixel-tall display when combined with EMA smoothing and bin summation.
 
-*(Tip: Add a 1-line comment right above `/ 3.125` in your source code—and update this section if needed—stating whether `3.125` in your exact line converts bin index, raw FFT magnitude, or scaled bar energy.)*
-
 ---
 
 ## Measured Performance Summary
